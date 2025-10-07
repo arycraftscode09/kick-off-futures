@@ -1,0 +1,14 @@
+{
+  "dependencies": {
+    "framer-motion": "^12.23.22",
+    "lucide-react": "^0.545.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "react-parallax-tilt": "^1.7.310",
+    "react-scroll-parallax": "^3.5.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.2",
+    "@types/react-dom": "^19.2.1"
+  }
+}
